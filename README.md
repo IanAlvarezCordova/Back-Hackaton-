@@ -1,6 +1,6 @@
-# Backend - Asistente de Verificación Política (Fact-Checker)
+# Backend - Asistente de Verificación Candidatos
 
-Este proyecto es un backend construido con FastAPI, LangChain y ChromaDB que funciona como un oráculo de fact-checking político para las elecciones.
+Este proyecto es un backend construido con FastAPI, LangChain y ChromaDB que funciona como un fact-checking político para las elecciones.
 
 ## ⚙️ Flujo Secuencial de Funcionamiento
 
